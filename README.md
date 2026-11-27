@@ -161,7 +161,7 @@ TaxiPulse/
 
 ```bash
 # 1. Clone
-git clone https://github.com/srujankothuri/TaxiPulse.git
+git clone https://github.com/username/TaxiPulse.git
 cd TaxiPulse
 
 # 2. Create virtual environment
