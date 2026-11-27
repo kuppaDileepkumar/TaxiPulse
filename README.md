@@ -16,7 +16,7 @@ An end-to-end data engineering platform processing **9.5M+ NYC taxi records** th
 
 | Resource | Link |
 |----------|------|
-| 📊 Analytics Dashboard | [taxipulse-srujankothuri.streamlit.app](https://taxipulse-srujankothuri.streamlit.app) |
+| 📊 Analytics Dashboard | [taxipulse-srujankothuri.streamlit.app](https://taxipulse-dileep-kumar.streamlit.app/) |
 | 💻 GitHub Repository | [github.com/srujankothuri/TaxiPulse](https://github.com/srujankothuri/TaxiPulse) |
 
 ---
@@ -250,6 +250,6 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ## 👤 Author
 
-**Venkata Srujan Kothuri**
+**Dileepkumar kuppa**
 - GitHub: [@srujankothuri](https://github.com/srujankothuri)
-- LinkedIn: [Connect with me](https://linkedin.com/in/srujankothuri)
+
